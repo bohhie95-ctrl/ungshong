@@ -1019,11 +1019,18 @@ function applyWeather(d) {
 }
 
 let weatherAt = 0;
+function hideWeatherLoading() {
+  const now = document.getElementById("w-now");
+  if (!weatherAt && now && now.textContent.indexOf("불러오는 중") >= 0) now.style.display = "none";
+}
 function loadWeather() {
-  return fetch(WEATHER_URL, { cache: "no-store" })
-    .then(r => r.ok ? r.json() : null)
+  const ctrl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 8000) : null;
+  return fetch(WEATHER_URL, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+    .then(r => r.ok ? r.json() : Promise.reject(new Error("http " + r.status)))
     .then(d => { applyWeather(d); weatherAt = Date.now(); })
-    .catch(() => { /* 오프라인이면 위 기본값 유지 */ });
+    .catch(() => { hideWeatherLoading(); /* 연결 실패 시 기본 예보만 유지 */ })
+    .then(() => { if (timer) clearTimeout(timer); });
 }
 loadWeather();
 setInterval(loadWeather, 30 * 60 * 1000);
