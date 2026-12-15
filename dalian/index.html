@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>다롄 2박 3일 가족 가이드</title>
+<meta name="description" content="2026.12.17~19 다롄 5인 가족여행 가이드 · 일정·먹거리·쇼핑·회화·지도">
+<meta property="og:title" content="다롄 2박 3일 가족 가이드">
+<meta property="og:description" content="2026.12.17(목)~12.19(토) · 일정·먹거리·쇼핑·중국어 회화·지도 한 페이지에">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f4ef">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --surface-2: #efece4;
+    --ink: #1e2329;
+    --muted: #67707b;
+    --line: #e2ddd2;
+    --z1: #2b6cb0;
+    --z1-soft: #e7f0fa;
+    --z2: #d95d39;
+    --z2-soft: #fdece6;
+    --z3: #7c5dfa;
+    --z3-soft: #efeafd;
+    --accent: #1f7a6c;
+    --accent-soft: #e3f4f0;
+    --gold: #c98a12;
+    --gold-soft: #fdf4df;
+    --shadow: 0 4px 16px rgba(24, 30, 38, 0.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #13161a;
+      --surface: #1b2026;
+      --surface-2: #242a32;
+      --ink: #f1f3f5;
+      --muted: #9aa4b2;
+      --line: #2d3540;
+      --z1: #63a4ff;
+      --z1-soft: rgba(99, 164, 255, 0.15);
+      --z2: #ff8566;
+      --z2-soft: rgba(255, 133, 102, 0.15);
+      --z3: #a992ff;
+      --z3-soft: rgba(169, 146, 255, 0.16);
+      --accent: #4cd4be;
+      --accent-soft: rgba(76, 212, 190, 0.14);
+      --gold: #f6c453;
+      --gold-soft: rgba(246, 196, 83, 0.15);
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16.5px; line-height: 1.55;
+  }
+  .wrap {
+    max-width: 820px; margin: 0 auto;
+    padding: 14px 14px calc(32px + env(safe-area-inset-bottom));
+  }
+  /* Compact Header */
+  .hero {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 13px 15px; box-shadow: var(--shadow);
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0; font-family: Jua, Pretendard, sans-serif;
+    font-size: 19px; font-weight: 400;
+  }
+  .hero-sub { margin: 2px 0 8px; font-size: 13.5px; color: var(--muted); }
+  .badges { display: flex; flex-wrap: wrap; gap: 5px; }
+  .badge {
+    font-size: 12.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+    background: var(--surface-2); color: var(--ink); border: 1px solid var(--line);
+  }
+  .badge.bday { background: var(--gold-soft); color: var(--gold); border-color: transparent; }
+  .badge.xiding { background: var(--z2-soft); color: var(--z2); border-color: transparent; }
+
+  .top-calc {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 13px; padding: 7px 12px; margin-bottom: 6px;
+    box-shadow: var(--shadow);
+  }
+  .top-calc-lbl { font-size: 12px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .top-calc input {
+    width: 88px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 5px 8px; font-size: 13px; font-weight: 700;
+    background: var(--surface-2); color: var(--ink);
+  }
+  .top-calc-out { font-size: 12.5px; font-weight: 800; color: var(--ink); flex: 1; text-align: right; white-space: nowrap; }
+
+  .sticky-bar {
+    position: sticky; top: 0; z-index: 30;
+    background: var(--bg); padding: 4px 0 6px;
+    margin-bottom: 6px;
+  }
+
+  .didi-chip {
+    display: inline-block; background: var(--surface-2); border: 1px solid var(--line);
+    border-radius: 8px; padding: 4px 10px; font-size: 13.5px; font-weight: 700;
+    color: var(--ink); user-select: all; margin: 2px 0;
+  }
+
+  /* 5 Clean Tabs */
+  .tabs {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+    background: var(--surface-2); padding: 4px; border-radius: 14px;
+    margin-bottom: 12px; border: 1px solid var(--line);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  }
+  .tab-btn {
+    border: 0; background: transparent; color: var(--muted);
+    padding: 8px 2px; border-radius: 10px;
+    font-size: 13px; font-weight: 800; cursor: pointer;
+    white-space: nowrap; transition: all .15s;
+  }
+  .tab-btn.active {
+    background: var(--surface); color: var(--ink);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 13px; box-shadow: var(--shadow);
+    margin-bottom: 10px;
+  }
+
+  /* Map */
+  .svg-map-box {
+    background: linear-gradient(180deg, rgba(43,108,176,0.08) 0%, rgba(31,122,108,0.06) 100%);
+    border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+    margin-bottom: 10px;
+  }
+  .svg-legend {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 11px; font-size: 11.5px; color: var(--muted);
+    border-bottom: 1px solid var(--line); background: var(--surface);
+  }
+  .legend-dots { display: flex; gap: 8px; align-items: center; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 3px; }
+  .svg-wrap { width: 100%; display: block; }
+  .pin-group { cursor: pointer; }
+  .pin-circle { transition: transform .15s; transform-box: fill-box; transform-origin: center; }
+  .pin-group.selected .pin-circle { fill: #ff2d55 !important; stroke-width: 3.5px; stroke: #ffe600; transform: scale(1.9); }
+  .pin-group.selected text { font-size: 11px !important; font-weight: 900 !important; fill: #ff2d55 !important; }
+  .pin-label {
+    font-size: 10.5px; font-weight: 700; fill: var(--ink);
+    paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round;
+    pointer-events: none;
+  }
+
+  .selected-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .place-title { margin: 0; font-size: 16.5px; font-weight: 800; }
+  .zone-pill { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .zone-pill.z0 { background: var(--accent-soft); color: var(--accent); }
+  .zone-pill.z1 { background: var(--z1-soft); color: var(--z1); }
+  .zone-pill.z2 { background: var(--z2-soft); color: var(--z2); }
+  .zone-pill.z3 { background: var(--z3-soft); color: var(--z3); }
+  .place-desc { margin: 0 0 10px; font-size: 13.5px; color: var(--muted); }
+
+  .didi-box {
+    background: var(--surface-2); border: 1px solid var(--line);
+    border-radius: 12px; padding: 9px 11px; margin-bottom: 10px;
+  }
+  .didi-label { font-size: 12.5px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+  .copy-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 5px 0; }
+  .copy-row + .copy-row { border-top: 1px dashed var(--line); }
+  .copy-text {
+    font-size: 14px; font-weight: 700; word-break: break-all;
+    user-select: all; -webkit-user-select: all;
+    padding: 3px 7px; border-radius: 6px; background: var(--surface);
+  }
+  .copy-text.en { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+  .copy-hint { font-size: 11px; color: var(--muted); white-space: nowrap; }
+  .map-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 7px; font-size: 12px; color: var(--muted); }
+  .map-link { color: var(--z1); font-weight: 700; text-decoration: none; }
+
+  /* Accordion (접고 열기) */
+  .acc-group {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; margin-bottom: 9px; overflow: hidden;
+  }
+  .acc-head {
+    width: 100%; border: 0; background: var(--surface); color: var(--ink);
+    padding: 12px 14px; display: flex; justify-content: space-between; align-items: center;
+    font-size: 15.5px; font-weight: 800; cursor: pointer; text-align: left;
+  }
+  .acc-head-left { display: flex; align-items: center; gap: 7px; }
+  .acc-count { font-size: 12px; font-weight: 700; color: var(--muted); }
+  .acc-arrow { font-size: 12px; color: var(--muted); transition: transform .15s; }
+  .acc-group.open .acc-arrow { transform: rotate(180deg); }
+  .acc-body { display: none; border-top: 1px solid var(--line); padding: 8px 10px; }
+  .acc-group.open .acc-body { display: block; }
+
+  /* Spot Item inside Accordion */
+  .spot-item {
+    border: 1px solid var(--line); border-radius: 11px;
+    background: var(--bg); margin-bottom: 7px; overflow: hidden;
+  }
+  .spot-item:last-child { margin-bottom: 0; }
+  .spot-item.active { border-color: var(--z1); }
+  .spot-row {
+    width: 100%; border: 0; background: transparent; color: var(--ink);
+    padding: 10px 11px; display: flex; justify-content: space-between; align-items: center;
+    gap: 8px; cursor: pointer; text-align: left;
+  }
+  .spot-name { font-size: 13.5px; font-weight: 800; }
+  .spot-short { font-size: 12px; color: var(--muted); margin-top: 1px; }
+  .spot-detail {
+    display: none; padding: 0 11px 10px; font-size: 13.5px; color: var(--muted);
+    border-top: 1px dashed var(--line); padding-top: 8px;
+  }
+  .spot-item.expanded .spot-detail { display: block; }
+  .spot-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; align-items: center; }
+
+  .mini-btn {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    font-size: 12px; font-weight: 700; padding: 5px 9px; border-radius: 8px; cursor: pointer;
+    user-select: all; -webkit-user-select: all;
+  }
+  .mini-btn.map-go { background: var(--accent-soft); color: var(--accent); border-color: transparent; user-select: none; -webkit-user-select: none; }
+
+  /* Filter Pills */
+  .day-pills { display: flex; gap: 6px; margin-bottom: 10px; overflow-x: auto; padding-bottom: 2px; }
+  .day-pill {
+    border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+    padding: 6px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+    cursor: pointer; white-space: nowrap;
+  }
+  .day-pill.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+
+  /* Schedule & Checkboxes */
+  .sched-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 13px; padding: 10px 11px; margin-bottom: 7px;
+  }
+  .sched-item.done { opacity: 0.55; }
+  .sched-item.highlight { border-color: var(--z2); background: linear-gradient(0deg, var(--z2-soft), var(--surface) 45%); }
+  .chk {
+    width: 22px; height: 22px; border-radius: 7px; border: 2px solid var(--line);
+    background: var(--surface); flex-shrink: 0; margin-top: 2px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #fff;
+  }
+  .sched-item.done .chk, .shop-item.done .chk { background: var(--accent); border-color: var(--accent); }
+  .sched-body { flex: 1; min-width: 0; }
+  .sched-time {
+    font-family: "JetBrains Mono", monospace; font-size: 12.5px; font-weight: 700;
+    color: var(--z1); background: var(--z1-soft); padding: 2px 6px; border-radius: 6px;
+  }
+  .sched-name { font-size: 15.5px; font-weight: 800; margin-left: 4px; }
+  .sched-desc { font-size: 13.5px; color: var(--muted); margin: 4px 0 6px; }
+
+  /* Food Cards */
+  .food-card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 13px; margin-bottom: 8px; overflow: hidden;
+  }
+  .food-head {
+    padding: 11px 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    cursor: pointer;
+  }
+  .food-name { font-size: 14.5px; font-weight: 800; }
+  .food-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .food-tag { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .food-tag.meal { background: var(--z2-soft); color: var(--z2); }
+  .food-tag.snack { background: var(--gold-soft); color: var(--gold); }
+  .food-body {
+    display: none; padding: 0 12px 11px; border-top: 1px dashed var(--line); padding-top: 8px;
+    font-size: 13px;
+  }
+  .food-card.open .food-body { display: block; }
+  .food-menu { background: var(--surface-2); padding: 8px 10px; border-radius: 9px; margin-bottom: 7px; }
+
+  /* Shopping Tab */
+  .shop-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    padding: 10px 0; border-bottom: 1px dashed var(--line);
+  }
+  .shop-item:last-child { border-bottom: 0; }
+  .shop-item.done { opacity: 0.55; }
+  .shop-item { color: var(--ink); text-align: left; width: 100%; font-family: inherit; }
+  .shop-title { font-size: 16px; font-weight: 800; color: var(--ink); }
+  .shop-desc { font-size: 13.5px; color: var(--muted); margin-top: 2px; }
+
+  /* Budget */
+  .budget-hero { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 10px; }
+  .stat-box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+  .stat-box.main { grid-column: 1 / -1; background: var(--accent-soft); border-color: transparent; }
+  .stat-k { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .stat-v { font-family: "JetBrains Mono", Pretendard, sans-serif; font-size: 19px; font-weight: 800; margin-top: 2px; }
+  .stat-box.main .stat-v { font-size: 23px; color: var(--accent); }
+  .ledger-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 13px; }
+  .ledger-row:last-child { border-bottom: 0; }
+  .ledger-amt { font-family: "JetBrains Mono", sans-serif; font-weight: 700; }
+  .calc-row { display: flex; gap: 8px; align-items: center; margin-top: 7px; }
+  .calc-input {
+    flex: 1; min-width: 0; padding: 9px 11px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--surface-2); color: var(--ink);
+    font-size: 15px; font-weight: 700; font-family: "JetBrains Mono", sans-serif;
+  }
+  .calc-out { font-size: 13.5px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .prompt-cta {
+    display: block; text-align: center; text-decoration: none;
+    background: var(--ink); color: var(--surface);
+    padding: 11px; border-radius: 12px; font-weight: 700; font-size: 13.5px; margin-top: 11px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>🇨🇳 다롄 5인 가족여행 마스터</h1>
+    <p class="hero-sub">2026.12.17(목) ~ 12.19(토) · 이비스 둥강 기준</p>
+    <div class="badges">
+      <span class="badge" id="clk-kr">🇰🇷 한국 --:--</span>
+      <span class="badge" id="clk-cn">🇨🇳 다롄 --:--</span>
+      <span class="badge" id="w-sun">🌅 일출 07:05 · 🌇 일몰 16:32</span>
+      <span class="badge" id="w-now">🌡️ 다롄 날씨 불러오는 중…</span>
+      <span class="badge" id="w-fc">☀️17일 -2~3° · ☁️18일 -4~-2° · ⛅19일 -5~1°</span>
+    </div>
+  </header>
+
+  <div class="sticky-bar">
+  <div class="top-calc">
+    <span class="top-calc-lbl">💴 위안→원</span>
+    <input type="number" id="cny-input" placeholder="위안 입력" inputmode="decimal">
+    <span class="top-calc-out" id="krw-out">0원 (1인 0원)</span>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="budget">🗣️ 회화·짐</button>
+    <button class="tab-btn" data-tab="map">🗺️ 지도</button>
+    <button class="tab-btn" data-tab="sched">📅 일정</button>
+    <button class="tab-btn" data-tab="food">🥟 먹거리</button>
+    <button class="tab-btn" data-tab="shop">🛍️ 쇼핑</button>
+  </nav>
+  </div>
+
+  <!-- TAB 1: MAP -->
+  <section id="panel-map" class="panel">
+    <div class="svg-map-box">
+      <div class="svg-legend">
+        <strong>핀을 누르면 아래 지도·디디가 바뀌어요</strong>
+        <div class="legend-dots">
+          <span><i class="dot" style="background:var(--z1)"></i>1일</span>
+          <span><i class="dot" style="background:var(--z2)"></i>2일</span>
+          <span><i class="dot" style="background:var(--z3)"></i>외곽</span>
+        </div>
+      </div>
+      <svg class="svg-wrap" viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,152 Q70,132 130,166 T260,152 T360,118 L360,210 L0,210 Z" fill="rgba(43,108,176,0.12)"/>
+        <path d="M250,0 Q290,55 360,70 L360,0 Z" fill="rgba(43,108,176,0.10)"/>
+        <polyline points="205,76 196,60 170,72 184,94 265,69 278,40" fill="none" stroke="var(--z1)" stroke-width="2" stroke-dasharray="4 3" opacity="0.55"/>
+        <polyline points="108,154 134,148 168,148 258,158" fill="none" stroke="var(--z2)" stroke-width="2" stroke-dasharray="4 3" opacity="0.55"/>
+        <path d="M85,180 Q155,195 225,178" fill="none" stroke="var(--gold)" stroke-width="2.5" opacity="0.75"/>
+        <text x="155" y="202" text-anchor="middle" font-size="10" font-weight="700" fill="var(--gold)">✨ 성해만대교 (금·토 19:30 조명쇼)</text>
+        <g id="svg-pins"></g>
+      </svg>
+    </div>
+
+    <div class="card">
+      <div class="selected-head">
+        <h2 class="place-title" id="sel-name">-</h2>
+        <span class="zone-pill z0" id="sel-zone">-</span>
+      </div>
+      <p class="place-desc" id="sel-desc">-</p>
+      <div class="didi-box">
+        <div class="didi-label">🚕 디디(DiDi) 목적지 · 톡 누르면 선택 → 바로 복사</div>
+        <div class="copy-row">
+          <span class="copy-text" id="sel-zh">-</span>
+          <span class="copy-hint">중국어</span>
+        </div>
+        <div class="copy-row">
+          <span class="copy-text en" id="sel-en">-</span>
+          <span class="copy-hint">영어</span>
+        </div>
+      </div>
+      <div class="map-actions">
+        <span>핀을 누르면 아래에 상세/고덕지도 링크가 열려요</span>
+        <a id="gmap-link" class="map-link" href="https://maps.google.com/?cid=6431358341302960772" target="_blank">Google 지도 열기 ↗</a>
+      </div>
+    </div>
+
+    <div id="map-accordions"></div>
+    <div class="card" style="margin-top:12px;"><div style="font-size:15px;font-weight:800;margin-bottom:6px;">🗺️ 고덕지도(高德地图) 바로 열기</div><div style="font-size:13px;color:var(--muted);margin-bottom:10px;">누르면 고덕지도 앱(또는 웹)이 바로 열려요. 별표(★) 저장이나 길찾기에 바로 쓰세요!</div><div style="display:flex;flex-wrap:wrap;gap:6px;">
+      <a href="https://uri.amap.com/marker?position=121.685247,38.926171&name=%E5%AE%9C%E5%BF%85%E6%80%9D%E5%B0%9A%E5%93%81%E9%85%92%E5%BA%97%28%E5%A4%A7%E8%BF%9E%E4%B8%9C%E6%B8%AF%E5%95%86%E5%8A%A1%E5%8C%BA%E5%BA%97%29&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🏨 이비스 둥강(숙소) ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.538611,38.965667&name=%E5%A4%A7%E8%BF%9E%E5%91%A8%E6%B0%B4%E5%AD%90%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">✈️ 다롄 공항 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.6798,38.9265&name=%E5%96%9C%E9%BC%8E%E6%B5%B7%E8%83%86%E6%B0%B4%E9%A5%BA%28%E4%B8%9C%E6%B8%AF%E5%BA%97%29&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🥟 시딩 둥강점 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.6815,38.9278&name=%E5%A4%A7%E8%BF%9E%E5%A8%81%E5%B0%BC%E6%96%AF%E6%B0%B4%E5%9F%8E&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🌊 둥강 베네치아 수성 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.636894,38.91638&name=%E6%9F%8F%E5%A8%81%E5%B9%B4%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🛍️ 파빌리온 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.644278,38.922278&name=%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🏛️ 중산광장 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.637391,38.928901&name=%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🪆 러시아풍 거리 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.6085,38.9188&name=%E4%B8%9C%E5%85%B3%E8%A1%97%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🏮 동관지에 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.588296,38.882699&name=%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">⭐ 성해광장 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.592,38.8755&name=%E8%8E%B2%E8%8A%B1%E5%B1%B1%E8%A7%82%E6%99%AF%E5%8F%B0&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🌉 연화산 전망대 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.681326,38.871294&name=%E5%A4%A7%E8%BF%9E%E6%B8%94%E4%BA%BA%E7%A0%81%E5%A4%B4&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🐟 어인부두 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.6822,38.8719&name=%E5%93%81%E6%B5%B7%E6%A5%BC%28%E6%B8%94%E4%BA%BA%E7%A0%81%E5%A4%B4%E6%80%BB%E5%BA%97%29&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🦀 품해루 어인부두점 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.6225,38.8675&name=%E6%BB%A8%E6%B5%B7%E8%B7%AF%E9%93%B6%E6%B2%99%E6%BB%A9&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🛣️ 빈하이루(은사탄) ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.59299,38.90497&name=%E6%AC%A7%E5%B8%9D%E8%B6%B3%E9%81%93%28%E5%90%8C%E6%B3%B0%E8%A1%97%E5%BA%97%29&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">💆 오우디 발마사지 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.65126,38.92365&name=%E6%9B%BC%E5%8F%A4%E9%A6%99SPA%E6%8C%89%E6%91%A9&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">💆 만구향 마사지관 ↗</a>
+      <a href="https://uri.amap.com/marker?position=121.6746,38.9241&name=%E6%AF%94%E4%BC%98%E7%89%B9%E8%B6%85%E5%B8%82%28%E4%B8%9C%E6%B8%AF%E5%BA%97%29&coordinate=wgs84&callnative=1" target="_blank" class="didi-chip" style="text-decoration:none;color:var(--ink);">🛒 비요트마트(동항) ↗</a>
+    </div></div>
+  </section>
+
+  <!-- TAB 2: SCHEDULE -->
+  <section id="panel-sched" class="panel">
+    <div class="day-pills" id="sched-pills">
+      <button class="day-pill active" data-day="d1">1일차 · 12/17(목)</button>
+      <button class="day-pill" data-day="d2">2일차 · 12/18(금) 🎂</button>
+      <button class="day-pill" data-day="d3">3일차 · 12/19(토)</button>
+      <button class="day-pill" data-day="all">전체</button>
+    </div>
+    <div id="sched-list"></div>
+  </section>
+
+  <!-- TAB 3: FOOD -->
+  <section id="panel-food" class="panel">
+    <div class="day-pills" id="food-pills">
+      <button class="day-pill active" data-f="all">전체</button>
+      <button class="day-pill" data-f="z1">1권역(시내)</button>
+      <button class="day-pill" data-f="z2">2권역(해안)</button>
+      <button class="day-pill" data-f="z3">3권역(외곽)</button>
+      <button class="day-pill" data-f="snack">🍢 간식·카페</button>
+    </div>
+    <div id="food-list"></div>
+  </section>
+
+  <!-- TAB 4: SHOPPING -->
+  <section id="panel-shop" class="panel">
+    <div id="shop-accordions"></div>
+  </section>
+
+  <!-- TAB 5: PREP (FAMILY) -->
+  <section id="panel-budget" class="panel active">
+    <div id="prep-accordions"></div>
+    <div class="acc-group" id="pocketCard">
+      <button class="acc-head" type="button" onclick="document.getElementById('pocketCard').classList.toggle('open')">
+        <span class="acc-head-left">✈️ 일정 · 날씨 · 호텔 안내 (가족 공용)</span>
+        <span class="acc-arrow">▼</span>
+      </button>
+      <div class="acc-body">
+        <div style="font-size:14.5px;line-height:1.65;color:var(--ink);margin-bottom:10px;">
+          • <b>일정</b>: 12/17(목) 09:35 인천 T2 → 09:55 다롄 · 12/19(토) 11:00 다롄 → 13:15 인천<br>
+          • <b>호텔</b>: 이비스 스타일스 다롄 둥강 (동방수성 바로 옆)<br>
+          • <b>호텔 주소(택시·입국신고서)</b>: <span class="didi-chip" style="display:inline-block;padding:2px 8px;">大连市中山区北斗街50号</span><br>
+          • <b>호텔 어메니티</b>: 칫솔·치약·샴푸·바디워시·샤워캡·빗·면도칼·비데·헤어드라이어·수건·슬리퍼·작은 냉장고 (폼클렌징·린스·스킨케어는 챙기기!)<br>
+          • <b>날씨·옷차림</b>: 12/17(-2~3°C·강풍) · 12/18(-4~-2°C) · 12/19(-5~1°C) → 한겨울 패딩+장갑+핫팩, 12/17 새벽 서울 이슬비 작은 우산!<br>
+          • <b>필수 소지</b>: <b>여권 원본 각자 필수</b> (호텔·입국·유적지), 휴지/물티슈(공중화장실 비치 X)<br>
+          • <b>수하물 주의</b>: 보조배터리는 <b>무조건 기내</b> / 고량주·주류는 <b>위탁수하물</b> 전용 / 하이디라오 발열팩은 반입 금지!
+        </div>
+        <div style="font-size:13px;font-weight:800;color:var(--muted);margin-bottom:5px;">🚕 디디 기사님 연락 올 때 그대로 보여 주기</div>
+        <div class="didi-chip" title="길게 눌러 복사">我是韩国人，请用软件联系 (한국인이라 앱 채팅으로 연락 주세요)</div>
+      </div>
+    </div>
+  </section>
+<div id="w-credit" style="text-align:center;font-size:10.5px;color:var(--muted);margin-top:8px;">날씨: <a href="https://open-meteo.com/" target="_blank" rel="noopener" style="color:var(--muted)">Open-Meteo</a> · 30분마다 자동 갱신</div>
+</div>
+
+<script>
+const PLACES = [
+  { id: "airport", zone: "z0", zoneLabel: "공항", name: "다롄 저우수이쯔 국제공항", zh: "大连周水子国际机场", en: "Dalian Zhoushuizi International Airport", short: "도착/출국 · 디디 대당 약 40위안(2대 약 1.6만)", hours: "24시간 운영 (국제선 2시간 전 도착 권장)", desc: "12/17 09:55 도착 · 12/19 11:00 출발. 🚕 숙소까지 디디 대당 약 40위안 (2대 총 약 80위안 · 15,600원).", lat: 38.965556, lng: 121.538333, url: "https://maps.google.com/?cid=1857413799196421158", sx: 68, sy: 34, label: "공항" },
+  { id: "ibis", zone: "z0", zoneLabel: "숙소", name: "이비스 스타일스 다롄 둥강", zh: "宜必思尚品酒店(大连东港威尼斯水城店)", en: "ibis Styles Dalian Donggang Venice Water City", short: "우리 숙소 · 동방수성 바로 옆", hours: "프런트 24시간 (체크인 14:00~ / 체크아웃 ~12:00)", desc: "우리 숙소! 🚕 시내(중산광장)까지 디디 대당 15~20위안 (2대 약 6,000~7,800원).", lat: 38.926171, lng: 121.685247, url: "https://maps.google.com/?cid=6431358341302960772", sx: 274, sy: 55, label: "숙소" },
+
+  { id: "zhongshan", zone: "z1", zoneLabel: "1일차 시내", name: "중산광장", zh: "中山广场", en: "Zhongshan Square", short: "유럽풍 광장 · 숙소서 디디 대당 15위안", hours: "연중무휴 24시간 개방 (야경 조명 일몰~22:00)", desc: "100년 된 유럽풍 근대 건물 원형 광장. 🚕 숙소서 디디 대당 약 15~18위안 (2대 약 6,000~7,000원).", photo: "광장 중앙에서 방사형 10개 도로와 옛 은행·오페라 건물 배경 인증샷! 비둘기 떼·앤티크 가로등이 포인트.", lat: 38.921600, lng: 121.643878, url: "https://maps.google.com/?cid=7580736715527481881", sx: 205, sy: 76, label: "중산광장" },
+  { id: "russia", zone: "z1", zoneLabel: "1일차 시내", name: "러시아풍거리 (러시아마을)", zh: "俄罗斯风情街", en: "Dalian Russia Folk Street", short: "러시아풍 거리 · 중산광장서 도보/디디 10위안", hours: "거리 24시간 개방 (상점 보통 09:00~21:00)", desc: "러시아 조차 시절 이국적 거리. 🚕 중산광장서 도보 15분 / 디디 대당 약 10~12위안 (2대 약 4,000~4,700원).", photo: "입구 붉은 첨탑 아치 & 파스텔톤 목조 건물 앞! 마트료시카 대형 인형 조형물이 대표 포토존.", lat: 38.927595, lng: 121.636648, url: "https://maps.google.com/?cid=5527163039372906871", sx: 196, sy: 60, label: "러시아거리" },
+  { id: "dongguan", zone: "z1", zoneLabel: "1일차 시내", name: "동관지에 (+201번 트램)", zh: "东关街", en: "Dongguan Street", short: "MZ 감성 골목 · 러시아거리서 디디 10~13위안", hours: "거리 24시간 (상점 10:00~22:00 · 트램 2위안 ~22:30)", desc: "레트로 감성 골목 & 201번 목조 트램(요금 2위안). 🚕 러시아거리서 디디 대당 10~13위안 (2대 약 4,500원).", photo: "벽돌 골목 '东关街' 간판 앞 & 거리 옆을 지나가는 201번 클래식 목조 트램 배경 샷이 베스트!", lat: 38.920340, lng: 121.622060, url: "https://maps.google.com/?q=%E4%B8%AD%E5%9B%BD%E8%BE%BD%E5%AE%81%E7%9C%81%E5%A4%A7%E8%BF%9E%E5%B8%82%E4%B8%9C%E5%85%B3%E8%A1%97", sx: 170, sy: 72, label: "동관지에" },
+  { id: "pavilion", zone: "z1", zoneLabel: "1일차 쇼핑", name: "파빌리온 쇼핑몰 · 마트", zh: "柏威年购物中心", en: "Pavilion Shopping Center", short: "대형 쇼핑몰 · 동관지어서 도보/디디 10위안", hours: "10:00~21:30 (금·토 22:00)", desc: "깔끔한 대형 쇼핑몰 & 지하 마트. 🚕 동관지어서 도보 10분 / 숙소까진 디디 대당 18~22위안 (2대 약 8,000원).", photo: "실내 아트리움 시즌 장식 & 지하 푸드코트·마트 간식 코너 구경.", lat: 38.917910, lng: 121.627066, url: "https://maps.google.com/?cid=8966042091850461306", sx: 184, sy: 94, label: "파빌리온" },
+  { id: "bainian", zone: "z1", zoneLabel: "1일차 쇼핑", name: "바이녠청 (청니와차오 몰)", zh: "百年城", en: "Bainian City Mall", short: "시내 백화점몰 · 중산광장서 도보/디디 10위안", hours: "09:30~21:30", desc: "청니와차오 핵심 백화점형 몰! 어른들 선물·차·잡화 쇼핑. 🚕 숙소서 디디 대당 15~18위안 (2대 약 6~7천 원).", photo: "대형 실내 아트리움 & 지하·상층 선물/차 전문 매장 구경.", lat: 38.916090, lng: 121.636394, url: "https://maps.google.com/?cid=4121839481811111776", sx: 198, sy: 94, label: "바이녠청" },
+  { id: "newmart", zone: "z1", zoneLabel: "1일차 마트", name: "신마트 (대련 신마터 · 시내)", zh: "大商新玛特(青泥洼店)", en: "New Mart Shopping Mall Dalian", short: "시내 대표 대형마트 · 중산광장서 디디 10위안", hours: "09:30~21:30", desc: "청니와차오 대형 백화점+지하 마트! 고량주·간식·기념품 한 번에 쇼핑. 🚕 숙소서 디디 대당 15~18위안.", photo: "지하 대형 슈퍼마켓 주류·간식 코너.", lat: 38.916495, lng: 121.633067, url: "https://maps.google.com/?cid=15389949000624520889", sx: 186, sy: 84, label: "신마트" },
+  { id: "donggang_mart", zone: "z1", zoneLabel: "숙소 근처 마트", name: "동항 마트 (베이커유 · 숙소 옆)", zh: "贝壳优超市(长江东路80号)", en: "Beikeyou Market Donggang", short: "숙소 바로 근처 마트 · 이비스서 디디 3분/도보", hours: "08:00~22:00", desc: "이비스 둥강 숙소에서 가장 가까운 동네 마트! 밤에 맥주·물·컵라면 사기 최고. 🚕 숙소서 디디 기본요금(10위안).", photo: "동항 거리 야경 & 밤 야식거리 장보기.", lat: 38.924100, lng: 121.674600, url: "https://maps.google.com/?cid=10003134709228175205", sx: 256, sy: 55, label: "동항마트" },
+  { id: "xiding", zone: "z1", zoneLabel: "1일차 저녁", name: "시딩 동항점 (성게만두)", zh: "喜鼎海胆水饺(东港店)", en: "Xiding Sea Urchin Dumplings Donggang", short: "성게알 만두 · 숙소서 도보 3~5분", hours: "11:00~21:30 (18:30 전 현장 발권 추천)", desc: "1일차(목) 18:00 예정! 🚕 숙소서 도보 이동 가능 (1인 150~200위안 · 5인 약 15~19만 원).", photo: "오픈 키친 만두 빚는 모습 & 노란 성게알 만두 한 상 사진 필수!", lat: 38.926150, lng: 121.688320, url: "https://maps.google.com/?cid=17955694811660547480", sx: 294, sy: 76, label: "시딩" },
+  { id: "watercity", zone: "z1", zoneLabel: "1일차 야경", name: "동방수성 (베니스 수상마을)", zh: "海昌东方水城", en: "Dongfang Water City", short: "운하 야경 · 무료 · 숙소 바로 옆", hours: "24시간 개방 (입장 무료 · 야경 조명 일몰~22:00)", desc: "베니스 모티브 성채 운하 마을! 🚕 숙소 바로 옆 도보 2분, 입장료 무료.", photo: "운하를 건너는 아치형 다리 위에서 유럽풍 성채 조명 + 물빛 반영 야경 샷!", lat: 38.926171, lng: 121.685247, url: "https://maps.google.com/?cid=6431358341302960772", sx: 265, sy: 69, label: "동방수성" },
+  { id: "marina", zone: "z1", zoneLabel: "1일차 동항", name: "둥강 선착장 · 음악분수", zh: "东港游艇码头", en: "Donggang Yacht Marina", short: "바다 산책로 · 무료 · 숙소 앞 도보 5분", hours: "05:00~22:00 (무료 · 음악분수는 겨울 미운영)", desc: "동방수성 앞 요트 선착장! 🚕 숙소서 도보 이동, 무료.", photo: "해안 데크 끝에서 정박된 요트들과 둥강 고층 빌딩 스카이라인 야경 샷.", lat: 38.931280, lng: 121.674670, url: "https://maps.google.com/?cid=17524383013802051391", sx: 278, sy: 40, label: "둥강선착장" },
+
+  { id: "xinghai", zone: "z2", zoneLabel: "2일차 해안", name: "성해광장 (조명쇼 뷰)", zh: "星海广场", en: "Xinghai Square", short: "다롄 1등 랜드마크 · 무료 · 디디 대당 25위안", hours: "24시간 개방 (무료 · 조명쇼 금~일 19:30/20:30)", desc: "아시아 최대 광장 (입장 무료). 🚕 숙소서 디디 대당 25~30위안 (2대 약 1만 원).", photo: "펼친 책 모양 조형물(百年城雕) + 갈매기 떼 + 밤엔 'I LOVE DALIAN' 빌딩과 19:30 대교 조명쇼!", lat: 38.881992, lng: 121.587834, url: "https://maps.google.com/?cid=6549945130003825257", sx: 134, sy: 148, label: "성해광장" },
+  { id: "lianhua", zone: "z2", zoneLabel: "2일차 해안", name: "연화산 전망대", zh: "莲花山观景台", en: "Lianhuashan Viewing Platform", short: "대교 파노라마 뷰 · 입장 약 40~80위안 · 디디 12위안", hours: "08:30~20:30 (셔틀·케이블카는 일몰 전후 마감 확인)", desc: "성해만대교가 한눈에 내려다보이는 다롄 1등 전망대! 🚕 성해광장서 디디 대당 약 12위안 (2대 약 4,700원).", photo: "전망대 2층 유리 난간에서 성해만대교 전체 S라인이 한 프레임에 들어오는 뷰 샷!", lat: 38.878840, lng: 121.601540, url: "https://maps.google.com/?cid=10050698566546898685", sx: 168, sy: 148, label: "연화산" },
+  { id: "wharf", zone: "z2", zoneLabel: "2일차 해안", name: "어인부두 (+품해루·모미카페)", zh: "渔人码头", en: "Fisherman's Wharf", short: "유럽풍 항구 · 성해광장서 디디 대당 25위안", hours: "24시간 개방 (모미카페 등 상점 10:00~21:00)", desc: "등대·요트 항구 마을 (입장 무료). 🚕 성해광장서 디디 대당 22~28위안 (2대 약 1만 원) / 숙소까진 대당 15위안.", photo: "방파제 끝 하얀 등대 + 알록달록 유럽풍 빨간 지붕 건물들 배경 샷!", lat: 38.877525, lng: 121.685120, url: "https://maps.google.com/?cid=2793597153396065630", sx: 258, sy: 158, label: "어인부두" },
+  { id: "oudi_massage", zone: "z2", zoneLabel: "2일차 밤 마사지", name: "오우디 풋 마사지 (성해광장 쪽)", zh: "欧帝足道(通泰街店)", en: "Oudi Foot Massage Tongtaijie", short: "발+전신 1인 100~160위안 · 5인 약 10~15만", hours: "10:00~01:00 (밤 늦게까지 운영)", desc: "평점 5.0! 성해광장 조명쇼 보고 바로 가기 좋은 발·전신 마사지. 🚕 성해광장서 디디 대당 10~12위안.", photo: "따뜻한 족욕 + 어른들 발·어깨 피로 풀기 최고!", lat: 38.904970, lng: 121.592990, url: "https://maps.google.com/?cid=16525250938565580104", sx: 148, sy: 116, label: "오우디마사지" },
+  { id: "manguxiang_massage", zone: "z1", zoneLabel: "시내 마사지", name: "만구샹 마사지관 (숙소·시내 사이)", zh: "满古香按摩馆(人民路37号)", en: "Manguxiang Massage Guan", short: "발+전신 1인 100~150위안 · 숙소서 디디 12위안", hours: "10:00~24:00", desc: "평점 4.7! 인민로 위치라 숙소 복귀 전 들르기 좋은 마사지샵. 🚕 숙소서 디디 대당 12~15위안.", photo: "숙소 근처 깔끔한 마사지 코스.", lat: 38.923650, lng: 121.651260, url: "https://maps.google.com/?cid=15216799014635857985", sx: 222, sy: 65, label: "만구샹마사지" },
+
+  { id: "lushun", zone: "z3", zoneLabel: "참고 · 외곽", name: "여순(뤼순) 감옥 · 관동법원", zh: "旅顺日俄监狱旧址博物馆", en: "Lushun Russo-Japanese Prison Museum", short: "무료 입장 · 시내서 디디 편도 대당 100~130위안", hours: "09:00~16:00 (무료 · 입장 마감 15:30 · 월 휴무)", desc: "안중근 의사 유적지 (입장 무료, 여권 지참). 🚕 시내서 편도 디디 대당 약 100~130위안 (2대 편도 약 4~5만 원).", photo: "안중근 의사 수감 감방(특별 보존 구역) & 추모 전시실.", lat: 38.824918, lng: 121.264580, url: "https://maps.google.com/?cid=830269606313627913", sx: 32, sy: 184, label: "여순감옥" },
+  { id: "jinshitan", zone: "z3", zoneLabel: "참고 · 외곽", name: "금석탄 국립 지질공원", zh: "金石滩国家旅游度假区", en: "Golden Pebble Beach", short: "입장 약 60~100위안 · 디디 편도 대당 110~140위안", hours: "08:30~17:00 (지질공원 코스별 60~100위안)", desc: "기암괴석 해변 공원. 🚕 시내서 편도 디디 대당 약 110~140위안 (2대 편도 약 4.5~5.5만 원 · 경전철 3호선 8위안).", photo: "해안 산책로 '공룡 탐해(거북 바위)' 기암괴석 포인트!", lat: 39.076202, lng: 121.965069, url: "https://maps.google.com/?cid=10485528351176348836", sx: 328, sy: 24, label: "금석탄" },
+  { id: "sunasia", zone: "z3", zoneLabel: "참고 · 실내대안", name: "성해해양세계 (참고용)", zh: "大连圣亚海洋世界", en: "Dalian Sunasia Ocean World", short: "참고용 · 입장 220위안(5인 21만 원) · 안 가도 됨", hours: "09:00~16:30 (겨울 기준 · 입장 마감 15:30)", desc: "너무 추울 때만 참고하는 실내 수족관(5인 21만 원이라 메인에선 제외). 🚕 성해광장 옆.", photo: "118m 해저터널 & 벨루가 수조.", lat: 38.878401, lng: 121.570719, url: "https://maps.google.com/?cid=13103376963306306697", sx: 108, sy: 154, label: "해양세계(참고)" },
+  { id: "museum", zone: "z3", zoneLabel: "참고 · 실내대안", name: "대련자연박물관 (참고용)", zh: "大连自然博物馆", en: "Dalian Natural History Museum", short: "참고용 · 무료 실내 · 여권 지참", hours: "09:00~16:30 (무료 · 입장 마감 16:00 · 월 휴무)", desc: "바닷바람 너무 추울 때 잠깐 피신용 무료 실내 박물관. 🚕 성해광장서 디디 대당 약 12위안.", photo: "중앙 홀 초대형 대왕고래 골격 표본.", lat: 38.870318, lng: 121.561561, url: "https://maps.google.com/?cid=5171484739718398343", sx: 80, sy: 168, label: "박물관(참고)" }
+];
+
+const SCHEDULE = [
+  { id: "d1_1", day: "d1", time: "09:55", name: "다롄 공항 도착 → 호텔 짐 보관", desc: "입국수속 후 디디 2대로 이비스 둥강 이동(약 35분, 대당 40위안).", placeId: "ibis" },
+  { id: "d1_2", day: "d1", time: "11:50", name: "점심 · 시자더 만두 / 르웨성 해산물", desc: "중산광장 근처에서 가볍게 점심 식사 (40~92위안).", placeId: "zhongshan" },
+  { id: "d1_3", day: "d1", time: "13:20", name: "중산광장 산책", desc: "유럽풍 근대 건축물 원형 광장 구경 (도보 30분).", placeId: "zhongshan" },
+  { id: "d1_4", day: "d1", time: "14:00", name: "러시아풍거리 (러시아마을)", desc: "중산광장에서 도보 15~20분. 마트료시카·초콜릿 구경.", placeId: "russia" },
+  { id: "d1_5", day: "d1", time: "14:50", name: "동관지에 + 201번 트램 · 파빌리온", desc: "러시아거리에서 택시 5~10분. 감성 카페·트램 구경 후 추우면 파빌리온 쇼핑몰.", placeId: "dongguan" },
+  { id: "d1_6", day: "d1", time: "15:45", name: "호텔 체크인 & 휴식", desc: "어른들 컨디션 충전 타임!", placeId: "ibis" },
+  { id: "d1_7", day: "d1", highlight: true, time: "18:00", name: "🥟 저녁 · 시딩(喜鼎) 동항점", desc: "성게알 만두·새우완자! 18:30 전후 현장 발권 추천 (150~200위안).", placeId: "xiding" },
+  { id: "d1_8", day: "d1", time: "19:40", name: "동방수성 & 둥강 선착장 야경", desc: "호텔 바로 옆! 운하 야경이랑 앞바다 선착장 산책 후 복귀.", placeId: "watercity" },
+
+  { id: "d2_1", day: "d2", time: "08:30", name: "호텔 조식 → 성해광장 여유 출발", desc: "수족관 패스하고 09:40 디디 2대로 여유롭게 이동 (대당 약 25~30위안).", placeId: "xinghai" },
+  { id: "d2_2", day: "d2", time: "10:15", name: "성해광장 + 갈매기·성해만대교 뷰", desc: "다롄 1등 랜드마크! 바다와 갈매기 보며 가볍게 산책 (입장 무료).", placeId: "xinghai" },
+  { id: "d2_3", day: "d2", time: "12:00", name: "점심 · 르웨밍 해산물 성해광장점", desc: "개불볶음밥·삼선먼즈 (1인 약 90위안 · 5인 약 8.8만 원).", placeId: "xinghai" },
+  { id: "d2_4", day: "d2", time: "13:40", name: "연화산 전망대 (성해만대교 파노라마 뷰)", desc: "성해만대교 전체가 내려다보이는 다롄 대표 전망 명소!", placeId: "lianhua" },
+  { id: "d2_5", day: "d2", time: "15:40", name: "어인부두 산책 & 모미카페", desc: "유럽풍 항구·등대 포토존, 모미카페서 따뜻한 커피 휴식.", placeId: "wharf" },
+  { id: "d2_6", day: "d2", highlight: true, time: "17:30", name: "🎂 생일 저녁 · 품해루 어인부두 본점", desc: "바다뷰 해산물 정식 (1인 130~150위안 · 5인 약 13~15만 원).", placeId: "wharf" },
+  { id: "d2_7", day: "d2", time: "18:55", name: "✨ 성해광장 이동 → 대교 조명쇼 (19:30)", desc: "어인부두서 18:55 출발(디디 22~28위안) → 19:30 조명쇼 감상!", placeId: "xinghai" },
+  { id: "d2_8", day: "d2", highlight: true, time: "20:15", name: "💆 5인 발·전신 마사지 (오우디 / 만구샹)", desc: "1인 100~160위안(5인 약 10~15만 원)! 성해광장 위 오우디 또는 숙소 쪽 만구샹.", placeId: "oudi_massage" },
+
+  { id: "d3_1", day: "d3", time: "08:15", name: "체크아웃 → 공항 출발", desc: "디디 2대로 약 35~40분 (11:00 다롄 출발 → 13:15 인천 도착).", placeId: "airport" }
+];
+
+const FOOD_MASTER = [
+  { zone: "z1", type: "meal", typeLabel: "1권역 · 식사", name: "시딩 동항점", zh: "喜鼎海胆水饺(东港店)", short: "1인 150~200위안 · 5인 약 15~19만 원", hours: "11:00~21:30", menu: "성게알 만두(1판 약 98위안) · 새우완자(약 58위안) · 해파리냉채(약 48위안)", desc: "다롄 1등 성게만두! 1일차 18:00 예정. 🚕 숙소서 도보 5분.", placeId: "xiding" },
+  { zone: "z1", type: "meal", typeLabel: "1권역 · 식사", name: "시자더 만두", zh: "喜家德水饺", short: "1인 약 40위안 · 5인 약 4만 원", hours: "10:00~21:30", menu: "새우삼선 만두(약 32위안) · 오이무침(약 16위안)", desc: "향신료 적고 담백해 어른들 입맛 100% 성공. 🚕 중산광장 근처.", placeId: "zhongshan" },
+  { zone: "z1", type: "meal", typeLabel: "1권역 · 식사", name: "르웨성 해산물 가정식", zh: "日月昇渔家菜", short: "1인 약 90위안 · 5인 약 8.8만 원", hours: "10:30~21:30", menu: "해삼볶음밥(약 58위안) · 가리비 당면찜(약 48위안) · 바지락볶음(약 38위안)", desc: "중산광장 근처 가성비 좋은 로컬 해산물 가정식.", placeId: "zhongshan" },
+  { zone: "z1", type: "meal", typeLabel: "1권역 · 식사", name: "즈항 해산물", zh: "紫航大酒店海鲜", short: "1인 약 125위안 · 5인 약 12만 원", hours: "11:00~21:30", menu: "생선찜(약 98위안) · 갯가재(약 88위안) · 오징어볶음(약 48위안)", desc: "동항에서 시딩 웨이팅 길 때 바로 가기 좋은 깔끔한 대안.", placeId: "watercity" },
+  { zone: "z1", type: "snack", typeLabel: "1권역 · 간식/야식", name: "랴오지에 야시장 & 탕후루", zh: "辽街夜市", short: "인당 15~50위안 (3천~1만 원)", hours: "17:00~23:30", menu: "철판오징어(15~20위안) · 삼선먼즈(15위안) · 양꼬치(개당 3~5위안) · 탕후루(10위안)", desc: "다롄 대표 야시장! 밤에 양꼬치에 대련 맥주(병당 8~12위안) 한잔 딱.", placeId: "zhongshan" },
+  { zone: "z1", type: "snack", typeLabel: "1권역 · 카페/간식", name: "동관지에 패왕차희 & 러시아 꿀케이크", zh: "东关街", short: "음료·간식 18~40위안 (3.5천~8천 원)", hours: "10:00~22:00", menu: "패왕차희 백아절현 밀크티(18~22위안) · 러시아 꿀케이크(25~35위안)", desc: "중국 1등 우롱밀크티랑 러시아거리 달달한 간식.", placeId: "dongguan" },
+
+  { zone: "z2", type: "meal", typeLabel: "2권역 · 식사 🎂", name: "품해루 어인부두 본점", zh: "品海楼(渔人码头店)", short: "1인 130~150위안 · 5인 약 13~15만 원", hours: "10:00~22:00", menu: "바삭한 가자미튀김(약 98위안) · 해삼요리(약 128위안) · 성게찜(개당 38위안)", desc: "2일차 생일 저녁 추천! 분위기 좋고 어른들 모시기 최고.", placeId: "wharf" },
+  { zone: "z2", type: "meal", typeLabel: "2권역 · 식사", name: "르웨밍 해산물 성해광장점", zh: "日月明海鲜大排档(星海广场店)", short: "1인 약 90위안 · 5인 약 8.8만 원", hours: "10:30~21:30", menu: "개불볶음밥(약 68위안) · 삼선먼즈(약 32위안) · 가리비찜(약 48위안)", desc: "성해광장 바로 옆! 개불볶음밥이 진짜 별미.", placeId: "xinghai" },
+  { zone: "z2", type: "meal", typeLabel: "2권역 · 식사", name: "왕라오류 철솥 생선조림", zh: "王老刘铁锅炖鱼", short: "1인 70~100위안 · 5인 약 7~9.5만 원", hours: "10:30~21:30", menu: "철솥 생선조림 대자(약 198~268위안) + 옥수수빵 추가(15위안)", desc: "성해광장 근처! 추운 날 다 같이 솥 둘러앉아 먹으면 최고.", placeId: "xinghai" },
+  { zone: "z2", type: "snack", typeLabel: "2권역 · 카페/간식", name: "모미카페 & 성해광장 어묵·군고구마", zh: "渔人码头 猫的天空之城", short: "음료 30~45위안 / 간식 10~20위안", hours: "카페 10:00~21:00 / 매점 ~20:30", menu: "아메리카노·밀크티(30~45위안) / 어묵꼬치(10위안)·군고구마(10~15위안)", desc: "바닷바람 쐬고 추울 때 몸 녹이며 쉬기 좋은 코스.", placeId: "wharf" },
+
+  { zone: "z3", type: "meal", typeLabel: "3권역 · 외곽 식사", name: "여순 · 금석탄 해산물 식당가", zh: "旅顺海鲜家常菜", short: "1인 60~120위안 · 5인 약 6~11.5만 원", hours: "10:30~20:30", menu: "여순 찐만두(25위안) · 황어조림(68위안) / 금석탄 대합찜·갯가재(78위안)", desc: "여순·금석탄 외곽 일정 갈 때 들르는 푸짐한 로컬 해산물.", placeId: "lushun" },
+  { zone: "z3", type: "snack", typeLabel: "3권역 · 간식", name: "금석탄 · 여순 길거리 간식", zh: "金石滩国家旅游度假区", short: "개당 5~15위안 (1천~3천 원)", hours: "09:00~17:30", menu: "찰옥수수(8위안) · 전병(10위안) · 탕후루(10위안)", desc: "외곽 구경할 때 잠깐 사 먹기 좋은 현지 길거리 간식.", placeId: "jinshitan" }
+];
+
+const SHOP_GROUPS = [
+  {
+    id: "biyoute", name: "신마트 · 비요트 마트 (시내 대형마트)", zh: "大商新玛特 · 比优特超市",
+    short: "08:00~21:30 · 과자·고량주·컵라면 제일 싼 곳",
+    desc: "🕒 운영시간 08:00~21:30 | 🚕 숙소서 디디 대당 15~18위안. 다롄 현지 가성비 1등 마트! 기념품 과자·술·간식 털기 최고.",
+    placeId: "newmart", url: "https://maps.google.com/?cid=15389949000624520889", open: true,
+    items: [
+      { id: "sh1", name: "🍍 파인애플 고량주 (대련노백간 · 大连老白干)", desc: "예상 약 15~25위안 (3,000~4,900원) | 다롄 쇼핑 1순위 주류! 파인애플 향이 달달해 맥주랑 섞어 마시면 최고." },
+      { id: "sh1b", name: "🍺 대련 맥주(카이선/다롄피지우) & 설화·칭따오", desc: "예상 캔·병당 약 5~10위안 (1,000~2,000원) | 현지 마트에서 사면 편의점 절반 값!" },
+      { id: "sh2", name: "🥛 대추 요거트 (红枣酸奶)", desc: "예상 약 8~12위안 (1,600~2,400원) | 진하고 고소한 중국 대표 요거트." },
+      { id: "sh3", name: "🍜 쏸라펀 · 토마토 컵라면", desc: "예상 개당 5~8위안 (1,000~1,600원) · 하이디라오 밀키트는 15~25위안 (발열팩 빼고 수하물)." },
+      { id: "sh4", name: "🍪 오레오 웨이퍼 · 레이즈 오이맛 과자", desc: "예상 봉지당 6~12위안 (1,200~2,400원) | 한국에 없는 중국 한정 맛 과자들!" }
+    ]
+  },
+  {
+    id: "donggang_mart", name: "동항 마트 (베이커유 · 숙소 바로 옆)", zh: "贝壳优超市(长江东路80号)",
+    short: "08:00~22:00 · 이비스 숙소서 디디 3분/도보",
+    desc: "🕒 08:00~22:00 | 🚕 숙소서 디디 기본요금(10위안). 밤에 숙소 들어가기 전 맥주·물·컵라면 급하게 사기 딱 좋은 동항 마트.",
+    placeId: "donggang_mart", url: "https://maps.google.com/?cid=10003134709228175205", open: false,
+    items: [
+      { id: "sh_dm1", name: "💧 생수 · 맥주 · 밤 야식 컵라면", desc: "생수 2~3위안 · 맥주 5~10위안 · 컵라면 5~8위안" }
+    ]
+  },
+  {
+    id: "pavilion", name: "파빌리온 쇼핑몰 (지하 마트)", zh: "柏威年购物中心",
+    short: "10:00~21:30(금토 22:00) · 동관지어서 도보/디디 10위안",
+    desc: "🕒 10:00~21:30 (금·토 22:00) | 🚕 숙소까진 디디 대당 18~22위안 (2대 약 8천 원). 동선 낭비 없는 대형 쇼핑몰.",
+    placeId: "pavilion", url: "https://maps.google.com/?cid=8966042091850461306", open: false,
+    items: [
+      { id: "sh5", name: "🛒 지하 슈퍼 간식·파인애플 고량주·중국 차", desc: "예상 고량주 20~30위안 / 과자 8~15위안 | 비요트마트 못 갈 때 여기서 한 번에 해결." },
+      { id: "sh6", name: "🧋 패왕차희 밀크티 · 에그타르트", desc: "예상 잔당 18~24위안 (3,500~4,700원) | 쇼핑몰 안 카페에서 몸 녹이기 딱 좋아." }
+    ]
+  },
+  {
+    id: "bainian", name: "바이녠청 (청니와차오 몰)", zh: "百年城",
+    short: "09:30~21:30 · 중산광장서 도보/디디 10위안",
+    desc: "🕒 09:30~21:30 | 🚕 숙소서 디디 대당 15~18위안 (2대 약 6~7천 원). 어른들 선물·잡화 구경하기 좋아요.",
+    placeId: "bainian", url: "https://maps.google.com/?cid=4121839481811111776", open: false,
+    items: [
+      { id: "sh7", name: "🍵 중국 잎차 · 우롱 티백 선물세트", desc: "예상 세트당 50~150위안 (1만~3만 원) | 어른들 선물용으로 깔끔한 중국 차." },
+      { id: "sh8", name: "🥃 고급 백주 (우량예·멍즈란 소용량 미니어처)", desc: "예상 100ml 소병 80~200위안 (1.5만~4만 원) | 주류 선물용." }
+    ]
+  },
+  {
+    id: "russia_shop", name: "러시아풍거리 (기념품 숍)", zh: "俄罗斯风情街",
+    short: "상점 09:00~21:00 · 중산광장서 도보 15분/디디 10위안",
+    desc: "🕒 상점 09:00~21:00 | 🚕 중산광장서 디디 대당 10~12위안 (2대 약 4.5천 원). 산책하며 바로 사는 기념품 거리.",
+    placeId: "russia", url: "https://maps.google.com/?cid=5527163039372906871", open: false,
+    items: [
+      { id: "sh9", name: "🍫 러시아 아리온카 초콜릿 (아기 얼굴)", desc: "예상 개당 12~20위안 (2,400~3,900원) | 달달해서 선물용으로 많이 사 가." },
+      { id: "sh10", name: "🍯 러시아 꿀케이크(메도빅) · 마트료시카 · 보드카", desc: "예상 꿀케이크 25~35위안 / 마트료시카 30~100위안 / 보드카 60~150위안." }
+    ]
+  }
+];
+
+const byId = id => PLACES.find(p => p.id === id);
+
+function selectTextEl(el) {
+  try {
+    const r = document.createRange();
+    r.selectNodeContents(el);
+    const s = window.getSelection();
+    s.removeAllRanges(); s.addRange(r);
+  } catch (e) {}
+}
+
+function activateTab(tabName) {
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + tabName));
+}
+
+function selectPlace(id, switchToMap) {
+  const p = byId(id);
+  if (!p) return;
+  document.getElementById("sel-name").textContent = p.name;
+  const pill = document.getElementById("sel-zone");
+  pill.textContent = p.zoneLabel;
+  pill.className = "zone-pill " + p.zone;
+  document.getElementById("sel-desc").innerHTML = (p.hours ? `<strong>🕒 ${p.hours}</strong><br>` : "") + p.desc + (p.photo ? `<br><strong>📸 포인트:</strong> ${p.photo}` : "");
+  document.getElementById("sel-zh").textContent = p.zh;
+  document.getElementById("sel-en").textContent = p.en;
+  const gmapEl = document.getElementById("gmap"); if (gmapEl) gmapEl.src = "embed/googlemap/" + p.lat.toFixed(6) + "," + p.lng.toFixed(6) + ",15";
+  document.getElementById("gmap-link").href = p.url;
+
+  document.querySelectorAll(".pin-group").forEach(g => { const on = g.dataset.id === id; g.classList.toggle("selected", on); if (on && g.parentNode) g.parentNode.appendChild(g); });
+  document.querySelectorAll(".spot-item").forEach(c => c.classList.toggle("active", c.dataset.id === id));
+
+  if (switchToMap) {
+    activateTab("map");
+    const sb = document.querySelector(".sticky-bar"); const mb = document.querySelector(".svg-map-box"); if (mb) { const y = mb.getBoundingClientRect().top + window.scrollY - (sb ? sb.offsetHeight + 8 : 0); window.scrollTo({ top: Math.max(0, y), behavior: "smooth" }); } else { window.scrollTo({ top: 0, behavior: "smooth" }); }
+  }
+}
+
+function renderMap() {
+  const svgPins = document.getElementById("svg-pins");
+  PLACES.forEach(p => {
+    const color = p.zone === "z1" ? "var(--z1)" : p.zone === "z2" ? "var(--z2)" : p.zone === "z3" ? "var(--z3)" : "var(--accent)";
+    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    g.setAttribute("class", "pin-group"); g.dataset.id = p.id;
+    const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    c.setAttribute("class", "pin-circle"); c.setAttribute("cx", p.sx); c.setAttribute("cy", p.sy); c.setAttribute("r", "6.5"); c.setAttribute("fill", color);
+    const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    t.setAttribute("class", "pin-label"); t.setAttribute("x", p.sx); t.setAttribute("y", p.sy - 9); t.setAttribute("text-anchor", "middle");
+    t.textContent = p.label;
+    g.appendChild(c); g.appendChild(t);
+    g.addEventListener("click", () => selectPlace(p.id, false));
+    svgPins.appendChild(g);
+  });
+
+  const groups = [
+    { z: "z0", title: "✈️ 공항 · 호텔 (이비스 둥강)", dot: "var(--accent)", open: false },
+    { z: "z1", title: "1권역 · 시내 + 동항 (1일차 코스)", dot: "var(--z1)", open: true },
+    { z: "z2", title: "2권역 · 남쪽 해안 (2일차 코스)", dot: "var(--z2)", open: false },
+    { z: "z3", title: "3권역 · 외곽 반나절 (참고용)", dot: "var(--z3)", open: false }
+  ];
+  const accWrap = document.getElementById("map-accordions");
+  groups.forEach(gr => {
+    const list = PLACES.filter(p => p.zone === gr.z);
+    const wrap = document.createElement("div");
+    wrap.className = "acc-group" + (gr.open ? " open" : "");
+    const head = document.createElement("button");
+    head.className = "acc-head";
+    head.innerHTML = `<span class="acc-head-left"><i class="dot" style="background:${gr.dot}"></i>${gr.title} <span class="acc-count">(${list.length})</span></span><span class="acc-arrow">▼</span>`;
+    head.addEventListener("click", () => wrap.classList.toggle("open"));
+
+    const body = document.createElement("div");
+    body.className = "acc-body";
+    list.forEach(p => {
+      const item = document.createElement("div");
+      item.className = "spot-item"; item.dataset.id = p.id;
+      const row = document.createElement("button");
+      row.className = "spot-row";
+      row.innerHTML = `<div><div class="spot-name">${p.name}</div><div class="spot-short">${p.short}</div></div><span class="acc-arrow">▾</span>`;
+      row.addEventListener("click", () => {
+        item.classList.toggle("expanded");
+        selectPlace(p.id, true);
+      });
+      const det = document.createElement("div");
+      det.className = "spot-detail";
+      const hrsHtml = p.hours ? `<div style="font-weight:700;color:var(--ink);margin-bottom:4px">🕒 ${p.hours}</div>` : "";
+      const photoHtml = p.photo ? `<div class="food-menu" style="margin-top:6px;margin-bottom:0"><strong>📸 필수 포인트 · 사진 명소</strong><br>${p.photo}</div>` : "";
+      det.innerHTML = `${hrsHtml}<div>${p.desc}</div>${photoHtml}<div class="spot-btns"></div>`;
+      const btns = det.querySelector(".spot-btns");
+
+      const zBtn = document.createElement("span");
+      zBtn.className = "mini-btn"; zBtn.textContent = p.zh;
+      zBtn.addEventListener("click", e => { e.stopPropagation(); selectTextEl(zBtn); });
+
+      const mBtn = document.createElement("button");
+      mBtn.className = "mini-btn map-go"; mBtn.textContent = "🗺️ 위 지도에 띄우기";
+      mBtn.addEventListener("click", e => { e.stopPropagation(); selectPlace(p.id, true); });
+
+      btns.appendChild(zBtn); btns.appendChild(mBtn);
+      item.appendChild(row); item.appendChild(det);
+      body.appendChild(item);
+    });
+    wrap.appendChild(head); wrap.appendChild(body);
+    accWrap.appendChild(wrap);
+  });
+
+  document.getElementById("sel-zh").addEventListener("click", e => selectTextEl(e.target));
+  document.getElementById("sel-en").addEventListener("click", e => selectTextEl(e.target));
+}
+
+function renderSchedule(filterDay) {
+  const list = document.getElementById("sched-list");
+  list.innerHTML = "";
+  const items = filterDay === "all" ? SCHEDULE : SCHEDULE.filter(s => s.day === filterDay);
+  items.forEach(item => {
+    const key = "dalian_done_" + item.id;
+    const isDone = localStorage.getItem(key) === "1";
+    const row = document.createElement("div");
+    row.className = "sched-item" + (isDone ? " done" : "") + (item.highlight ? " highlight" : "");
+    const chk = document.createElement("button");
+    chk.className = "chk"; chk.textContent = isDone ? "✓" : "";
+    chk.addEventListener("click", () => {
+      const next = localStorage.getItem(key) === "1" ? "0" : "1";
+      localStorage.setItem(key, next);
+      row.classList.toggle("done", next === "1");
+      chk.textContent = next === "1" ? "✓" : "";
+    });
+    const p = byId(item.placeId);
+    const body = document.createElement("div");
+    body.className = "sched-body";
+    body.innerHTML = `<div><span class="sched-time">${item.time}</span><span class="sched-name">${item.name}</span></div><div class="sched-desc">${item.desc}</div><div class="spot-btns"></div>`;
+    const btns = body.querySelector(".spot-btns");
+    if (p) {
+      const bMap = document.createElement("button");
+      bMap.className = "mini-btn map-go"; bMap.textContent = "🗺️ 지도";
+      bMap.addEventListener("click", () => selectPlace(p.id, true));
+      const bCopy = document.createElement("span");
+      bCopy.className = "mini-btn"; bCopy.textContent = p.zh;
+      bCopy.addEventListener("click", () => selectTextEl(bCopy));
+      btns.appendChild(bMap); btns.appendChild(bCopy);
+    }
+    row.appendChild(chk); row.appendChild(body);
+    list.appendChild(row);
+  });
+}
+
+function renderFood(filter) {
+  const box = document.getElementById("food-list");
+  box.innerHTML = "";
+  const items = FOOD_MASTER.filter(f => filter === "all" ? true : filter === "snack" ? f.type === "snack" : f.zone === filter);
+  items.forEach(f => {
+    const card = document.createElement("div");
+    card.className = "food-card";
+    card.innerHTML = `
+      <div class="food-head">
+        <div><div class="food-name">${f.name}</div><div class="food-sub">${f.short}</div></div>
+        <span class="food-tag ${f.type}">${f.typeLabel}</span>
+      </div>
+      <div class="food-body">
+        <div class="food-menu">${f.hours ? `<div><strong>🕒 운영시간:</strong> ${f.hours}</div>` : ""}<div><strong>대표 메뉴:</strong> ${f.menu}</div><div style="color:var(--muted);margin-top:3px">${f.desc}</div></div>
+        <div class="spot-btns"></div>
+      </div>
+    `;
+    card.querySelector(".food-head").addEventListener("click", () => card.classList.toggle("open"));
+    const btns = card.querySelector(".spot-btns");
+    const zSpan = document.createElement("span");
+    zSpan.className = "mini-btn"; zSpan.textContent = f.zh;
+    zSpan.addEventListener("click", e => { e.stopPropagation(); selectTextEl(zSpan); });
+    btns.appendChild(zSpan);
+    if (f.placeId && byId(f.placeId)) {
+      const bMap = document.createElement("button");
+      bMap.className = "mini-btn map-go"; bMap.textContent = "🗺️ 지도·디디";
+      bMap.addEventListener("click", e => { e.stopPropagation(); selectPlace(f.placeId, true); });
+      btns.appendChild(bMap);
+    }
+    box.appendChild(card);
+  });
+}
+
+function renderShop() {
+  const acc = document.getElementById("shop-accordions");
+  SHOP_GROUPS.forEach(sg => {
+    const wrap = document.createElement("div");
+    wrap.className = "acc-group" + (sg.open ? " open" : "");
+    const head = document.createElement("button");
+    head.className = "acc-head";
+    head.innerHTML = `<div><div>🏬 ${sg.name} <span class="acc-count">(${sg.items.length})</span></div><div class="spot-short">${sg.short}</div></div><span class="acc-arrow">▼</span>`;
+    head.addEventListener("click", () => wrap.classList.toggle("open"));
+
+    const body = document.createElement("div");
+    body.className = "acc-body";
+
+    const info = document.createElement("div");
+    info.style.marginBottom = "8px";
+    info.innerHTML = `<div class="spot-short" style="margin-bottom:6px">${sg.desc}</div><div class="spot-btns"></div>`;
+    const btns = info.querySelector(".spot-btns");
+    const zSpan = document.createElement("span");
+    zSpan.className = "mini-btn"; zSpan.textContent = sg.zh;
+    zSpan.addEventListener("click", () => selectTextEl(zSpan));
+    btns.appendChild(zSpan);
+    if (sg.placeId && byId(sg.placeId)) {
+      const bMap = document.createElement("button");
+      bMap.className = "mini-btn map-go"; bMap.textContent = "🗺️ 지도";
+      bMap.addEventListener("click", () => selectPlace(sg.placeId, true));
+      btns.appendChild(bMap);
+    } else {
+      const link = document.createElement("a");
+      link.className = "mini-btn map-go"; link.href = sg.url; link.target = "_blank"; link.style.textDecoration = "none";
+      link.textContent = "Google 지도 ↗";
+      btns.appendChild(link);
+    }
+    body.appendChild(info);
+
+    sg.items.forEach(s => {
+      const key = "dalian_shop_" + s.id;
+      const isDone = localStorage.getItem(key) === "1";
+      const row = document.createElement("div");
+      row.className = "shop-item" + (isDone ? " done" : "");
+      const chk = document.createElement("button");
+      chk.className = "chk"; chk.textContent = isDone ? "✓" : "";
+      chk.addEventListener("click", () => {
+        const next = localStorage.getItem(key) === "1" ? "0" : "1";
+        localStorage.setItem(key, next);
+        row.classList.toggle("done", next === "1");
+        chk.textContent = next === "1" ? "✓" : "";
+      });
+      const itemBody = document.createElement("div");
+      itemBody.innerHTML = `<div class="shop-title">${s.name}</div><div class="shop-desc">${s.desc}</div>`;
+      row.appendChild(chk); row.appendChild(itemBody);
+      body.appendChild(row);
+    });
+
+    wrap.appendChild(head); wrap.appendChild(body);
+    acc.appendChild(wrap);
+  });
+}
+
+document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => activateTab(btn.dataset.tab)));
+document.querySelectorAll("#sched-pills .day-pill").forEach(p => {
+  p.addEventListener("click", () => {
+    document.querySelectorAll("#sched-pills .day-pill").forEach(x => x.classList.remove("active"));
+    p.classList.add("active"); renderSchedule(p.dataset.day);
+  });
+});
+document.querySelectorAll("#food-pills .day-pill").forEach(p => {
+  p.addEventListener("click", () => {
+    document.querySelectorAll("#food-pills .day-pill").forEach(x => x.classList.remove("active"));
+    p.classList.add("active"); renderFood(p.dataset.f);
+  });
+});
+document.getElementById("cny-input").addEventListener("input", e => {
+  const v = parseFloat(e.target.value) || 0;
+  const krw = Math.round(v * 200);
+  document.getElementById("krw-out").textContent = krw.toLocaleString() + "원 (1인 " + Math.round(krw / 5).toLocaleString() + "원)";
+});
+
+const PREP_GROUPS = [
+  {
+    id: "phrases", title: "🗣️ 필수 중국어 회화 (누르면 음성 🔊)", open: true,
+    isPhrase: true,
+    items: [
+      { id: "ph1", name: "안녕하세요", desc: "你好 (Nǐ hǎo · 니하오)" },
+      { id: "ph2", name: "감사합니다", desc: "谢谢 (Xièxie · 시에시에)" },
+      { id: "ph3", name: "실례합니다 / 죄송해요", desc: "不好意思 (Bù hǎoyìsi · 뿌 하오이쓰)" },
+      { id: "ph4", name: "저기요! (직원 부를 때)", desc: "服务员 (Fúwùyuán · 푸우위엔)" },
+      { id: "ph5", name: "이거 주세요", desc: "我要这个 (Wǒ yào zhège · 워 야오 쩌거)" },
+      { id: "ph6", name: "얼마예요?", desc: "多少钱? (Duōshao qián? · 뚜오샤오 치엔?)" },
+      { id: "ph7", name: "너무 비싸요", desc: "太贵了 (Tài guì le · 타이 꾸이 러)" },
+      { id: "ph8", name: "조금만 깎아 주세요", desc: "便宜一点 (Piányi yìdiǎn · 피엔이 이디엔)" },
+      { id: "ph9", name: "계산할게요", desc: "买单 (Mǎidān · 마이단)" },
+      { id: "ph10", name: "영수증 주세요", desc: "请给我小票 (Qǐng gěi wǒ xiǎopiào · 칭 게이 워 시아오피아오)" },
+      { id: "ph11", name: "화장실 어디예요?", desc: "洗手间在哪儿? (Xǐshǒujiān zài nǎr? · 시쇼우지엔 짜이 나얼?)" },
+      { id: "ph12", name: "고수 빼 주세요", desc: "不要香菜 (Bú yào xiāngcài · 부 야오 시앙차이)" },
+      { id: "ph13", name: "덜 맵게 해 주세요", desc: "微辣 (Wēi là · 웨이 라)" },
+      { id: "ph14", name: "여기 세워 주세요 (택시)", desc: "请在这里停车 (Qǐng zài zhèlǐ tíngchē · 칭 짜이 쩌리 팅처)" },
+      { id: "ph15", name: "위챗페이 돼요?", desc: "可以微信支付吗? (Kěyǐ Wēixìn zhīfù ma? · 커이 웨이신즈푸 마?)" },
+      { id: "ph16", name: "알리페이 돼요?", desc: "可以支付宝吗? (Kěyǐ Zhīfùbǎo ma? · 커이 즈푸바오 마?)" },
+      { id: "ph17", name: "괜찮아요", desc: "没关系 (Méi guānxi · 메이 꾸안시)" },
+      { id: "ph18", name: "필요 없어요", desc: "不用了 (Búyòng le · 부용 러)" }
+    ]
+  },
+  {
+    id: "pack", title: "🧳 캐리어 쌀 짐 풀 체크리스트 (의류·세면·전자·필수)", open: false,
+    items: [
+      { id: "pk1", name: "🛂 여권 원본 (5인 전원! · 유효기간 6개월 이상)", desc: "공항·호텔·유적지 입장까지 계속 필요. 절대 빼먹지 말기!" },
+      { id: "pk2", name: "💳 실물 비자/마스터 카드 2장 + 비상 현금 소액", desc: "호텔 디포짓·조식 추가 결제용 실물 카드 필수." },
+      { id: "pk3", name: "🩲 속옷 & 양말 (2박 3일 + 여벌 1일치)", desc: "팬티·브라·양말 넉넉히 3~4세트, 두꺼운 수면양말도 추천!" },
+      { id: "pk4", name: "👕 상의 · 하의 · 내복(히트텍) · 잠옷", desc: "2박 3일 코디 + 히트텍(바닷바람 매서움!) + 편한 잠옷." },
+      { id: "pk5", name: "🧥 한겨울 아우터 · 목도리 · 장갑 · 비니/귀마개 · 핫팩", desc: "12/17 강풍 + 영하권! 붙이는/흔드는 핫팩은 위탁수하물 추천." },
+      { id: "pk6", name: "🪥 칫솔 · 치약 · 폼클렌징 · 클렌징티슈/오일", desc: "이비스 호텔에 칫솔·치약·샴푸·바디워시·슬리퍼 있긴 하지만 개인 칫솔·클렌징 챙기기!" },
+      { id: "pk7", name: "🧴 기초화장품 · 선크림 · 립밤 · 핸드크림 · 바디로션", desc: "다롄 겨울 바람 건조해서 립밤·보습제 필수 (기내용은 100ml 이하)." },
+      { id: "pk8", name: "💄 색조화장품 · 면봉 · 머리끈 · 빗 · 고데기/미니드라이기", desc: "사진 잘 나오게 메이크업 파우치랑 머리 정리 용품 (무선 고데기는 공항 반입 거절 많아 가급적 유선 챙기기!)." },
+      { id: "pk9", name: "👓 안경 · 렌즈 · 렌즈통/식염수 · 선글라스", desc: "겨울 햇빛 반사 + 잘 때 안경/렌즈케이스 잊지 말기." },
+      { id: "pk10", name: "🔋 보조배터리 · 폰 충전기 · 케이블 · 멀티어댑터(돼지코)", desc: "보조배터리는 무조건 기내 수하물(위탁 금지)! 돼지코 1~2개." },
+      { id: "pk11", name: "🧻 휴대용 휴지 · 물티슈 · 손소독제", desc: "중국 공중화장실은 휴지 없는 곳 많아 외출 가방에 필수." },
+      { id: "pk12", name: "💊 상비약 (감기약·진통제·소화제·지사제·밴드·연고)", desc: "해산물 많이 먹으니까 소화제·지사제 꼭 챙기기!" },
+      { id: "pk13", name: "✈️ 목베개 · 이어폰 · 볼펜 (기내 입국신고서용!)", desc: "기내에서 입국카드 적을 때 볼펜 있으면 줄 안 서고 바로 작성!" },
+      { id: "pk14", name: "☔ 작은 접이식 우산 · 여벌 비닐/지퍼백 · 쇼핑백", desc: "12/17 새벽 서울 이슬비 대비 + 귀국 시 고량주·선물 완충 포장용!" }
+    ]
+  },
+  {
+    id: "before", title: "📱 중국 가기 전 할 일 체크 (D-1 필수)", open: false,
+    items: [
+      { id: "pr1", name: "💳 알리페이 · 위챗페이 카드 2장 이상 연결", desc: "실명인증은 완료! 해외결제 되는 비자/마스터 카드 2장 이상 등록 & 결제 비밀번호 기억하기. (200위안 초과 결제 시 3% 수수료 붙으니 넘으면 나눠 결제!)" },
+      { id: "pr2", name: "🚕 디디(DiDi) 앱 또는 알리페이 미니프로그램 로그인", desc: "도착하자마자 공항서 2대 바로 부르게 한국 번호 로그인·카드 연결 테스트!" },
+      { id: "pr3", name: "🗺️ 고덕지도(高德地图) · 파파고 중국어 오프라인 다운", desc: "중국선 구글맵이 느리거나 부정확할 수 있어 고덕지도+파파고(사진 번역) 필수." },
+      { id: "pr4", name: "📶 유심/eSIM 설치 및 개통 안내 캡처", desc: "다롄 공항 내려서 바로 데이터 켜지게 QR/APN 설정 미리 저장." },
+      { id: "pr5", name: "✈️ 모바일 체크인 (12/16 09:35 오픈!) & 5인 좌석 확인", desc: "대한항공(KE) 앱/웹에서 사전 좌석·체크인 확인." },
+      { id: "pr6", name: "📝 중국 입국신고용 호텔 정보 확인", desc: "기내/공항 입국카드 작성 시 호텔명(ibis Styles Dalian Donggang) · 주소(大连市中山区北斗街50号) 적기!" },
+      { id: "pr7", name: "🚖 한국 공항택시 새벽 05:00 픽업 최종 확인", desc: "12/17 05:00 픽업 기사님 연락처·차량 번호 전날 밤 확인!" }
+    ]
+  }
+];
+
+function renderPrep() {
+  const acc = document.getElementById("prep-accordions");
+  if (!acc) return;
+  acc.innerHTML = "";
+  PREP_GROUPS.forEach(pg => {
+    const wrap = document.createElement("div");
+    wrap.className = "acc-group" + (pg.open ? " open" : "");
+    const head = document.createElement("button");
+    head.className = "acc-head"; head.type = "button";
+    head.innerHTML = `<span class="acc-head-left">${pg.title} <span class="acc-count">${pg.items.length}개</span></span><span class="acc-arrow">▼</span>`;
+    head.addEventListener("click", () => wrap.classList.toggle("open"));
+
+    const body = document.createElement("div");
+    body.className = "acc-body";
+    pg.items.forEach(p => {
+      if (pg.isPhrase) {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "shop-item";
+        row.style.cssText = "width:100%;text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface);";
+        row.innerHTML = `<div style="flex:1"><div class="shop-title">${p.name}</div><div class="shop-desc">${p.desc}</div></div><span class="mini-btn" style="background:var(--accent-soft);color:var(--accent);border:0;white-space:nowrap;">🔊 듣기</span>`;
+        row.addEventListener("click", () => {
+          if (window._curAudio) { window._curAudio.pause(); window._curAudio.currentTime = 0; }
+          const a = new Audio("audio/" + p.id + ".mp3");
+          window._curAudio = a;
+          const badge = row.querySelector("span.mini-btn");
+          badge.textContent = "🔊 재생중";
+          a.onended = () => { badge.textContent = "🔊 듣기"; };
+          a.play().catch(() => { try { if (window.speechSynthesis) { const u = new SpeechSynthesisUtterance(p.desc.split(" (")[0]); u.lang = "zh-CN"; window.speechSynthesis.speak(u); badge.textContent = "🔊 재생"; } else { badge.textContent = "🔊 다시"; } } catch(e) { badge.textContent = "🔊 다시"; } });
+        });
+        body.appendChild(row);
+        return;
+      }
+      const key = "dalian_prep_" + p.id;
+      const isDone = localStorage.getItem(key) === "1";
+      const row = document.createElement("div");
+      row.className = "shop-item" + (isDone ? " done" : "");
+      const chk = document.createElement("button");
+      chk.className = "chk"; chk.textContent = isDone ? "✓" : "";
+      chk.addEventListener("click", () => {
+        const next = localStorage.getItem(key) === "1" ? "0" : "1";
+        localStorage.setItem(key, next);
+        row.classList.toggle("done", next === "1");
+        chk.textContent = next === "1" ? "✓" : "";
+      });
+      const itemBody = document.createElement("div");
+      itemBody.innerHTML = `<div class="shop-title">${p.name}</div><div class="shop-desc">${p.desc}</div>`;
+      row.appendChild(chk); row.appendChild(itemBody);
+      body.appendChild(row);
+    });
+    wrap.appendChild(head); wrap.appendChild(body);
+    acc.appendChild(wrap);
+  });
+}
+
+
+function updateClocks() {
+  const now = new Date();
+  const fmt = (tz) => new Intl.DateTimeFormat("ko-KR", { timeZone: tz, hour: "2-digit", minute: "2-digit", hour12: false }).format(now);
+  const kr = document.getElementById("clk-kr");
+  const cn = document.getElementById("clk-cn");
+  if (kr) kr.textContent = "🇰🇷 한국 " + fmt("Asia/Seoul");
+  if (cn) cn.textContent = "🇨🇳 다롄 " + fmt("Asia/Shanghai");
+}
+updateClocks();
+setInterval(updateClocks, 10000);
+
+/* ---------- 날씨: Open-Meteo 실시간 자동 갱신 (별도 서버 없이 브라우저에서 직접 호출) ---------- */
+const WEATHER_URL = "https://api.open-meteo.com/v1/forecast?latitude=38.926171&longitude=121.685247&current=temperature_2m,apparent_temperature,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=Asia%2FShanghai&forecast_days=4";
+
+const WMO_KO = {
+  0: ["☀️", "맑음"], 1: ["🌤️", "대체로 맑음"], 2: ["⛅", "구름 조금"], 3: ["☁️", "흐림"],
+  45: ["🌫️", "안개"], 48: ["🌫️", "안개"],
+  51: ["🌦️", "약한 이슬비"], 53: ["🌦️", "이슬비"], 55: ["🌦️", "이슬비"],
+  56: ["🌧️", "어는 이슬비"], 57: ["🌧️", "어는 이슬비"],
+  61: ["🌧️", "약한 비"], 63: ["🌧️", "비"], 65: ["🌧️", "강한 비"],
+  66: ["🌧️", "어는 비"], 67: ["🌧️", "어는 비"],
+  71: ["🌨️", "약한 눈"], 73: ["🌨️", "눈"], 75: ["❄️", "폭설"], 77: ["🌨️", "눈알갱이"],
+  80: ["🌦️", "약한 소나기"], 81: ["🌦️", "소나기"], 82: ["⛈️", "강한 소나기"],
+  85: ["🌨️", "소낙눈"], 86: ["❄️", "강한 소낙눈"],
+  95: ["⛈️", "뇌우"], 96: ["⛈️", "우박 뇌우"], 99: ["⛈️", "우박 뇌우"]
+};
+function wmoKo(code) { return WMO_KO[code] || ["🌡️", ""]; }
+function hhmm(iso) { return (iso || "").slice(11, 16); }
+
+function applyWeather(d) {
+  if (!d) return;
+  const cur = d.current || {};
+  const day = d.daily || {};
+  const times = day.time || [];
+  const sun = document.getElementById("w-sun");
+  const now = document.getElementById("w-now");
+  const fc = document.getElementById("w-fc");
+
+  if (sun && day.sunrise && day.sunset && times.length) {
+    sun.textContent = `🌅 일출 ${hhmm(day.sunrise[0])} · 🌇 일몰 ${hhmm(day.sunset[0])}`;
+  }
+  if (now && typeof cur.temperature_2m === "number") {
+    const [, cond] = wmoKo(cur.weather_code);
+    const feel = (typeof cur.apparent_temperature === "number") ? ` · 체감 ${Math.round(cur.apparent_temperature)}°C` : "";
+    now.textContent = `🌡️ 다롄 지금 ${Math.round(cur.temperature_2m)}°C${feel}${cond ? " · " + cond : ""}`;
+  }
+
+  // 여행 기간(12/17~19) 예보 우선, 지나면 오늘부터 3일
+  const TRIP_DAYS = ["2026-12-17", "2026-12-18", "2026-12-19"];
+  let picks = times.map((t, i) => ({ t, i })).filter(o => TRIP_DAYS.indexOf(o.t) >= 0);
+  if (!picks.length) picks = times.map((t, i) => ({ t, i })).slice(0, 3);
+  if (fc && picks.length) {
+    fc.textContent = picks.map(({ t, i }) => {
+      const [emoji, cond] = wmoKo(day.weather_code[i]);
+      const lo = Math.round(day.temperature_2m_min[i]);
+      const hi = Math.round(day.temperature_2m_max[i]);
+      return `${t.slice(8, 10)}일 ${emoji}${cond}(${lo}~${hi}°)`;
+    }).join(" · ");
+    fc.style.display = "inline-block";
+  }
+}
+
+let weatherAt = 0;
+function loadWeather() {
+  return fetch(WEATHER_URL, { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null)
+    .then(d => { applyWeather(d); weatherAt = Date.now(); })
+    .catch(() => { /* 오프라인이면 위 기본값 유지 */ });
+}
+loadWeather();
+setInterval(loadWeather, 30 * 60 * 1000);
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && Date.now() - weatherAt > 10 * 60 * 1000) loadWeather();
+});
+
+
+renderMap();
+selectPlace("ibis", false);
+renderSchedule("d1");
+renderFood("all");
+renderShop();
+renderPrep();
+</script>
+</body>
+</html>
